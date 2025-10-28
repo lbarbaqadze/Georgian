@@ -1,0 +1,588 @@
+.containerOne {
+    width: 100%;
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+}
+
+.componentTwo {
+    width: 100%;
+}
+
+.componentOne {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 120px;
+    position: relative;
+}
+
+.heroText {
+    z-index: 1;
+    color: white;
+}
+
+.heroTitle {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.heroSubtitle {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.button1 {
+    padding: 12px 50px;
+    font-size: 1.3rem;
+    border-radius: 25px;
+    border: none;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.button1:hover {
+    background-color: rgb(74, 154, 121);
+    transform: translateY(-2px);
+}
+
+
+@media screen and (max-width: 768px) {
+    .heroTitle {
+        font-size: 3.5rem;
+    }
+
+    .heroSubtitle {
+        font-size: 1.1rem;
+    }
+
+    .button1 {
+        padding: 8px 30px;
+        font-size: 1.2rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .heroTitle {
+        font-size: 2.5rem;
+    }
+
+    .heroSubtitle {
+        font-size: 1rem;
+    }
+
+    .button1 {
+        padding: 8px 30px;
+        font-size: 1.1rem;
+    }
+
+    .heroText {
+        padding: 0 15px;
+    }
+}
+
+.containerTwo {
+    width: 100%;
+    text-align: center;
+    margin: 50px 0;
+}
+
+.containerTwo h1 {
+    font-size: 40px;
+    position: relative;
+    display: inline-block;
+    padding: 0 20px;
+    color: rgb(51, 85, 71);
+    font-weight: bold;
+}
+
+.containerTwo h1::before,
+.containerTwo h1::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 500px;
+    height: 4px;
+    background-color: #234738ff;
+}
+
+.containerTwo h1::before {
+    right: 100%;
+    margin-right: 20px;
+}
+
+.containerTwo h1::after {
+    left: 100%;
+    margin-left: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .containerTwo h1 {
+        font-size: 35px;
+    }
+
+    .containerTwo h1::before {
+        right: 90%;
+        margin-right: 20px;
+    }
+
+    .containerTwo h1::after {
+        left: 90%;
+        margin-left: 20px;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    .containerTwo h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+}
+
+.timeline {
+    position: relative;
+    margin: 80px auto;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background-color: #234738ff;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+.timelineItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    gap: 50px;
+}
+
+.timelineItem::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    background-color: rgb(80, 170, 132);
+    border-radius: 50%;
+    z-index: 1;
+    box-shadow: 0 0 10px rgba(129, 184, 153, 0.2);
+}
+
+.timelineItem:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.text {
+    flex: 1;
+    color: #234738;
+    text-align: right;
+}
+
+.timelineItem:nth-child(even) .text {
+    text-align: left;
+}
+
+.text h3 {
+    font-size: 1.8rem;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.text p {
+    font-size: 1.1rem;
+    margin: 5px 0;
+}
+
+.image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 768px) {
+    .timeline {
+        width: 90%;
+        gap: 50px;
+    }
+
+    .timelineItem {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+        flex-direction: row;
+    }
+
+    .timelineItem:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .image img {
+        width: 220px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .text {
+        max-width: 60%;
+        text-align: left;
+    }
+
+    .text h2 {
+        font-size: 1.5rem;
+    }
+
+    .text h3 {
+        font-size: 1.1rem;
+    }
+
+    .text p {
+        font-size: 0.95rem;
+    }
+
+    .timelineItem::before {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+@media screen and (max-width: 530px) {
+    .timeline {
+        width: 92%;
+        /* მაგალითად, ცოტა უფრო ვიწრო */
+        gap: 45px;
+        margin: 60px auto;
+    }
+
+    .timelineItem {
+        gap: 20px;
+        flex-direction: row;
+        /* მარცხენა/მარჯვენის აღდგენა */
+    }
+
+    .timelineItem:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .image img {
+        width: 200px;
+        height: 140px;
+    }
+
+    .text {
+        max-width: 58%;
+    }
+
+    .text h2 {
+        font-size: 1.4rem;
+    }
+
+    .text h3 {
+        font-size: 1.05rem;
+    }
+
+    .text p {
+        font-size: 0.93rem;
+    }
+
+    .timelineItem::before {
+        width: 15px;
+        height: 15px;
+    }
+}
+
+
+@media screen and (max-width: 445px) {
+    .timelineItem::before {
+        width: 14px;
+        height: 14px;
+    }
+
+    .timeline {
+        width: 95%;
+        gap: 40px;
+        margin: 55px auto;
+    }
+
+    .timeline::before {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .timelineItem {
+        gap: 15px;
+    }
+
+    .image img {
+        width: 180px;
+        height: 120px;
+    }
+
+    .text {
+        max-width: 55%;
+    }
+
+    .text h2 {
+        padding-left: 5px;
+        font-size: 1.3rem;
+    }
+
+    .text h3 {
+        padding-left: 5px;
+        font-size: 1rem;
+    }
+
+    .text p {
+        padding-left: 5px;
+        font-size: 0.9rem;
+    }
+}
+
+@media screen and (max-width: 396px) {
+    .timelineItem::before {
+        width: 12px;
+        height: 12px;
+    }
+
+    .timeline {
+        width: 96%;
+        gap: 35px;
+    }
+
+    .timelineItem {
+        gap: 10px;
+    }
+
+    .image img {
+        width: 150px;
+        height: 100px;
+    }
+
+    .text {
+        max-width: 50%;
+    }
+
+    .text h2 {
+        font-size: 1.1rem;
+    }
+
+    .text h3 {
+        font-size: 0.9rem;
+    }
+
+    .text p {
+        padding-left: 5px;
+        font-size: 0.8rem;
+        line-height: 1.2;
+    }
+
+    .timeline::before {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 2px;
+    }
+}
+
+.containerThree {
+    padding: 20px 100px;
+    width: 100%;    
+}
+
+.containerThree h1 {
+    font-size: 50px;
+    position: relative;
+    display: inline-block;
+    padding: 0 20px;
+    color: rgb(51, 85, 71);
+    font-weight: bold;
+}
+
+.containerThree h1::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 850px;
+    height: 4px;
+    background-color: #234738ff;
+}
+
+.containerThree h1::after {
+    left: 100%;
+    margin-left: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .containerThree {
+        padding: 0px 20px;
+    }
+
+    .containerThree h1 {
+        font-size: 35px;
+    }
+
+    .containerThree h1::after {
+        left: 90%;
+        margin-left: 20px;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    .containerThree h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+}
+.componentThree {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+    justify-items: center; 
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;  
+    height: 200px;
+    background-color: rgb(220, 240, 220);
+    border-radius: 30px;
+    border: 1px solid #234738;        
+    padding: 20px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.div {
+    display: flex;
+    align-items: center;    
+    gap: 10px;
+}
+
+.icon2 {
+    font-size: 20px;
+}
+
+.card h6 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.card p {
+    font-size: 15px;
+    margin-top: 8px;
+    line-height: 1.4;
+}
+
+@media screen and (max-width: 1024px) {
+    .containerThree{
+        padding: 20px 30px;
+    }
+    .componentThree {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+@media screen and (max-width: 689px) {
+    .componentThree {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    .card {
+        max-width: none;
+    }
+}
+.containerFour{
+    width: 100%;
+    padding: 20px 120px;
+    text-align: right;
+}
+.containerFour h1 {
+    font-size: 55px;
+    position: relative;
+    display: inline-block;
+    padding: 0 20px;
+    color: rgb(51, 85, 71);
+    font-weight: bold;
+}
+
+.containerFour h1::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 1000px;
+    height: 4px;
+    background-color: #234738ff;
+}
+
+.containerFour h1::before {
+    right: 100%;
+    margin-right: 20px;
+}
+@media screen and (max-width: 1024px){
+    .containerFour{
+        padding: 20px 30px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .containerFour h1 {
+        font-size: 35px;
+    }
+
+    .containerFour h1::before {
+        right: 90%;
+        margin-right: 20px;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    .containerFour h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+}

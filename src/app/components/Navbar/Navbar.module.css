@@ -1,0 +1,144 @@
+.container {
+    background-color: rgba(216, 246, 232, 0.6);
+    backdrop-filter: blur(1px);
+    padding: 4px;
+    width: 80%;
+    border-radius: 30px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 25px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;    
+}
+
+.logo:hover {
+    color: white;
+}
+
+.containerFluid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.button {
+    background-color: transparent;
+    padding: 5px 25px;
+    border-radius: 20px;
+    border: 1px solid white;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background-color: rgb(127, 178, 137);
+    border: 0;
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 300;
+    transition: 0.2s;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.link:hover {
+    background-color: rgb(127, 178, 137);
+    border: 0;
+}
+
+.menuicon {
+    border: 0 !important;
+    color: white !important;
+    display: none;
+    font-size: 24px !important;
+    cursor: pointer;
+    background-color: transparent;
+    transition: 0.2s;
+}
+
+.menuicon:hover {
+    color: rgb(127, 178, 137);
+    ;
+}
+
+.dark {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.mode {
+    font-size: 22px;
+    cursor: pointer;
+    background-color: transparent;
+    border: 1px solid white;    
+    border-radius: 50%;
+    padding: 5px;
+    color: rgb(60, 57, 57);
+}
+
+@media screen and (max-width: 1024px) {
+    .container {
+        width: 90%;
+    }
+
+    .menu ul {
+        gap: 0px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .logo {
+        font-size: 19px;
+    }
+}
+
+@media screen and (max-width:725px) {
+    .menu {
+        display: none;
+    }
+
+    .menuicon {
+        display: block;
+    }
+
+    .button {
+        display: none;        
+    }
+    .dark{
+        position: absolute;
+        right: 60px;        
+    }
+
+}
+
+@media screen and (max-width: 470px) {
+    .container {
+        padding: 8px 2px;
+    }
+
+    .logo {
+        gap: 5px;
+        font-size: 15px;
+    }
+    .mode{
+        font-size: 18px;
+    }
+}
