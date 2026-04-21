@@ -7,27 +7,27 @@ const path = process.env.NODE_ENV === 'production' ? '/Georgian' : '';
 
 const images = [
   { 
-    src: `${path}/home-images/bg2.png`, 
+    src: `/home-images/bg2.png`, 
     title: 'Tbilisi', 
     text: 'Discover the Vibrant Heart of Tbilisi City!' 
   },
   { 
-    src: `${path}/home-images/baxmaro.webp`, 
+    src: `/home-images/baxmaro.webp`, 
     title: 'Bakhmaro', 
     text: 'Breathe Fresh Mountain Air in Bakhmaro!' 
   },
   { 
-    src: `${path}/home-images/bg4.jpg`, 
+    src: `/home-images/bg4.jpg`, 
     title: 'Kazbegi', 
     text: 'Stand Among the Majestic Peaks of Kazbegi!' 
   },
   { 
-    src: `${path}/home-images/bg3.jpg`, 
+    src: `/home-images/bg3.jpg`, 
     title: 'Signaghi', 
     text: 'Fall in Love with Romantic Signaghi Town!' 
   },
   { 
-    src: `${path}/home-images/bg5.jpg`, 
+    src: `/home-images/bg5.jpg`, 
     title: 'Achara', 
     text: 'Sun, Sea, and Lush Green in Achara!' 
   },

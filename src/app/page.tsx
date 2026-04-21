@@ -15,8 +15,6 @@ export default function Home() {
     import("bootstrap/dist/js/bootstrap.bundle.min.js");
   }, []);
 
-  const path = process.env.NODE_ENV === 'production' ? '/Georgian' : ''
-
   const Data = [
     {
       icon: faPerson,
@@ -44,7 +42,7 @@ export default function Home() {
 
     <>
       <div className={styles.containerOne}
-        style={{ backgroundImage: `url(${path}/home-images/bg6.jpg)` }}
+        style={{ backgroundImage: `url(/home-images/bg6.jpg)` }}
       >
         <div className={styles.componentTwo}>
           <Navbar />
@@ -75,7 +73,7 @@ export default function Home() {
               <p>Start your journey in Tbilisi stroll through the Old Town, discover Narikala Fortress, and enjoy the vibrant city life.</p>
             </div>
             <div className={styles.image}>
-              <img src={`${path}/home-images/tbilisi.jpg`} alt="Tbilisi" />
+              <img src={`/home-images/tbilisi.jpg`} alt="Tbilisi" />
             </div>
           </div>
 
@@ -86,7 +84,7 @@ export default function Home() {
               <p>Walk the charming streets of Signagi, Georgia “City of Love,” overlooking the stunning Alazani Valley.</p>
             </div>
             <div className={styles.image}>
-              <img src={`${path}/home-images/signagi.jpg`} alt="Signagi" />
+              <img src={`/home-images/signagi.jpg`} alt="Signagi" />
             </div>
           </div>
 
@@ -97,7 +95,7 @@ export default function Home() {
               <p>Finish your journey in Kazbegi — explore the majestic Caucasus Mountains and visit Gergeti Trinity Church.</p>
             </div>
             <div className={styles.image}>
-              <img src={`${path}/home-images/yazbegi.jpg`} alt="Kazbegi" />
+              <img src={`/home-images/yazbegi.jpg`} alt="Kazbegi" />
             </div>
           </div>
         </div>

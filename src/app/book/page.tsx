@@ -8,16 +8,16 @@ import { faTrash } from '@fortawesome/free-solid-svg-icons';
 
 const path = process.env.NODE_ENV === 'production' ? '/Georgian' : '';
 const tours = [
-    { id: 1, name: "Tbilisi Tour", desc: "Explore the city of Tbilisi", price: 200, image: `${path}/tours-images/tbilisi.jpg` },
-    { id: 2, name: "Kazbegi Adventure", desc: "Mountains and nature", price: 350, image: `${path}/tours-images/kazbegi.jpg` },
-    { id: 3, name: "Batumi Relax", desc: "Beach and fun", price: 250, image: `${path}/tours-images/batumi.jpg` },
-    { id: 4, name: "Mtskheta Cultural Walk", desc: "Visit ancient churches and history", price: 180, image: `${path}/tours-images/mcxeta.jpg` },
-    { id: 5, name: "Uplistsikhe & Gori Tour", desc: "Cave city and Stalin museum", price: 220, image: `${path}/tours-images/upliscixe.jpg` },
-    { id: 6, name: "Svaneti Trek", desc: "Hiking in the Svaneti region", price: 400, image: `${path}/tours-images/svaneti.jpg` },
-    { id: 7, name: "Borjomi & Bakuriani", desc: "Nature, spa, and relaxation", price: 300, image: `${path}/tours-images/borjomi.jpeg` },
-    { id: 8, name: "Vardzia Cave Complex", desc: "Explore the ancient cave monastery", price: 270, image: `${path}/tours-images/vardzia.jpg` },
-    { id: 9, name: "Signagi & Kakheti Wine Tour", desc: "Wine tasting and sightseeing", price: 320, image: `${path}/tours-images/kakheti.jpg` },
-    { id: 10, name: "Racha & Shaori Lake", desc: "Adventure and nature trip", price: 380, image: `${path}/tours-images/racha.jpeg` },
+    { id: 1, name: "Tbilisi Tour", desc: "Explore the city of Tbilisi", price: 200, image: `/tours-images/tbilisi.jpg` },
+    { id: 2, name: "Kazbegi Adventure", desc: "Mountains and nature", price: 350, image: `/tours-images/kazbegi.jpg` },
+    { id: 3, name: "Batumi Relax", desc: "Beach and fun", price: 250, image: `/tours-images/batumi.jpg` },
+    { id: 4, name: "Mtskheta Cultural Walk", desc: "Visit ancient churches and history", price: 180, image: `/tours-images/mcxeta.jpg` },
+    { id: 5, name: "Uplistsikhe & Gori Tour", desc: "Cave city and Stalin museum", price: 220, image: `/tours-images/upliscixe.jpg` },
+    { id: 6, name: "Svaneti Trek", desc: "Hiking in the Svaneti region", price: 400, image: `/tours-images/svaneti.jpg` },
+    { id: 7, name: "Borjomi & Bakuriani", desc: "Nature, spa, and relaxation", price: 300, image: `/tours-images/borjomi.jpeg` },
+    { id: 8, name: "Vardzia Cave Complex", desc: "Explore the ancient cave monastery", price: 270, image: `/tours-images/vardzia.jpg` },
+    { id: 9, name: "Signagi & Kakheti Wine Tour", desc: "Wine tasting and sightseeing", price: 320, image: `/tours-images/kakheti.jpg` },
+    { id: 10, name: "Racha & Shaori Lake", desc: "Adventure and nature trip", price: 380, image: `/tours-images/racha.jpeg` },
 ];
 
 export default function BookTour() {
@@ -52,7 +52,7 @@ export default function BookTour() {
     return (
         <>            
             <div className={styles.containerOne}
-                style={{ backgroundImage: `url(${path}/destination-images/bg6.jpg)` }}
+                style={{ backgroundImage: `url(/destination-images/bg6.jpg)` }}
             >
                 <div className={styles.componentTwo}>
                     <Navbar />

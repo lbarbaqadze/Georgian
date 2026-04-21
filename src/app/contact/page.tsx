@@ -62,7 +62,7 @@ export default function Home() {
         <>
 
             <div className={styles.containerOne}
-                style={{ backgroundImage: `url(${path}/home-images/bg6.jpg)` }}
+                style={{ backgroundImage: `url(/home-images/bg6.jpg)` }}
             >
                 <div className={styles.componentTwo}>
                     <Navbar />

@@ -16,42 +16,42 @@ export default function Home() {
 
     const cards = [
         {
-            img: `${path}/destination-images/tbilisi.jpg`,
+            img: `/destination-images/tbilisi.jpg`,
             title: 'Tbilisi — The City That Never Sleeps',
             location: 'Tbilisi',
             duration: '2-3 days',
             text: 'Discover the heart of Georgia — a mix of ancient streets, sulfur baths, and modern architecture. A perfect harmony of tradition and innovation.',
         },
         {
-            img: `${path}/destination-images/svaneti.webp`,
+            img: `/destination-images/svaneti.webp`,
             title: 'Svaneti — The Land of Towers',
             location: 'Mestia',
             duration: '4-5 days',
             text: 'Nestled among the Caucasus Mountains, Svaneti offers breathtaking views, ancient towers, and a glimpse into Georgias untouched traditions.',
         },
         {
-            img: `${path}/destination-images/batumi.jpeg`,
+            img: `/destination-images/batumi.jpeg`,
             title: 'Batumi — Pearl of the Black Sea',
             location: 'Adjara',
             duration: '3-4 days',
             text: 'A vibrant seaside city where the mountains meet the sea. Enjoy palm-lined boulevards, stunning sunsets, and the charm of Georgias coast.',
         },
         {
-            img: `${path}/destination-images/kazbegi.jpg`,
+            img: `/destination-images/kazbegi.jpg`,
             title: 'Kazbegi — Where Heaven Touches Earth',
             location: 'Stepantsminda',
             duration: '3-4 days',
             text: 'Experience majestic mountain peaks, the legendary Gergeti Trinity Church, and nature that feels truly divine.',
         },
         {
-            img: `${path}/destination-images/kakheti.jpg`,
+            img: `/destination-images/kakheti.jpg`,
             title: 'Kakheti — The Wine Paradise',
             location: 'Telavi',
             duration: '2-3 days',
             text: 'Explore Georgias wine region — ancient vineyards, cozy cellars, and endless hospitality in the cradle of winemaking.',
         },
         {
-            img: `${path}/destination-images/bakuriani.jpg`,
+            img: `/destination-images/bakuriani.jpg`,
             title: 'Bakuriani — Winter Wonderland',
             location: 'Samtskhe-Javakheti',
             duration: '3-5 days',
@@ -62,7 +62,7 @@ export default function Home() {
     return (
         <>
             <div className={styles.containerOne}
-                style={{ backgroundImage: `url(${path}/destination-images/bg6.jpg)` }}
+                style={{ backgroundImage: `url(/destination-images/bg6.jpg)` }}
             >
                 <div className={styles.componentTwo}>
                     <Navbar />
@@ -139,7 +139,7 @@ export default function Home() {
                 <div className="row text-center">
                     <div className="col-lg-4">
                         <img
-                            src={`${path}/destination-images/tbilisi.jpg`}
+                            src={`/destination-images/tbilisi.jpg`}
                             className="bd-placeholder-img rounded-circle"
                             width="140"
                             height="140"
@@ -159,7 +159,7 @@ export default function Home() {
 
                     <div className="col-lg-4">
                         <img
-                            src={`${path}/destination-images/svaneti.webp`}
+                            src={`/destination-images/svaneti.webp`}
                             className="bd-placeholder-img rounded-circle"
                             width="140"
                             height="140"
@@ -180,7 +180,7 @@ export default function Home() {
 
                     <div className="col-lg-4">
                         <img
-                            src={`${path}/destination-images/batumi.jpeg`}
+                            src={`/destination-images/batumi.jpeg`}
                             className="bd-placeholder-img rounded-circle"
                             width="140"
                             height="140"
@@ -213,7 +213,7 @@ export default function Home() {
                     </div>
                     <div className="col-md-5">
                         <img
-                            src={`${path}/destination-images/kazbegi.jpg`}
+                            src={`/destination-images/kazbegi.jpg`}
                             className="featurette-image img-fluid mx-auto rounded-3 shadow"
                             alt="Kazbegi mountains"
                             width="500"
@@ -237,7 +237,7 @@ export default function Home() {
                     </div>
                     <div className="col-md-5 order-md-1">
                         <img
-                            src={`${path}/destination-images/mcxeta.jpg`}
+                            src={`/destination-images/mcxeta.jpg`}
                             className="featurette-image img-fluid mx-auto rounded-3 shadow"
                             alt="Mtskheta Jvari Monastery"
                             width="500"
@@ -260,7 +260,7 @@ export default function Home() {
                     </div>
                     <div className="col-md-5">
                         <img
-                            src={`${path}/destination-images/food.webp`}
+                            src={`/destination-images/food.webp`}
                             className="featurette-image img-fluid mx-auto rounded-3 shadow"
                             alt="Georgian Supra"
                             width="500"
